@@ -1,4 +1,4 @@
-module go.iannl.com/sweeprec
+module github.com/iannl/sweeprec
 
 go 1.26.1
 
